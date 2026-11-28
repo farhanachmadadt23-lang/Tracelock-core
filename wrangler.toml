@@ -1,0 +1,11 @@
+name = "tracelock-core"
+main = "src/index.ts"
+compatibility_date = "2026-11-28"
+
+[vars]
+ISSUER = "tracelock"
+KEY_ID = "tl-dev-001"
+
+# Set secrets before deployment:
+# npx wrangler secret put PRIVATE_KEY_PKCS8_B64
+# npx wrangler secret put PUBLIC_KEY_SPKI_B64

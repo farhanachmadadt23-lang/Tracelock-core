@@ -1,0 +1,20 @@
+{
+  "name": "tracelock-core",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "keys": "node scripts/generate-keys.mjs"
+  },
+  "dependencies": {
+    "canonicalize": "^2.1.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20261128.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.50.0"
+  }
+}
