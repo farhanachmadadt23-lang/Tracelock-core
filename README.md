@@ -128,3 +128,4 @@ The payload itself is canonicalized separately before SHA-256 hashing.
 3. Add authentication and rate limiting before public hosted usage.
 4. Add append-only transparency log with Merkle inclusion proofs.
 5. Add a stable v1 specification only after independent implementations pass conformance tests.
+CI trigger test.
